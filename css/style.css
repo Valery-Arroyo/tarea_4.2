@@ -1,0 +1,583 @@
+/********** Template CSS **********/
+:root {
+    --primary: #3CB815;
+    --secondary: #F65005;
+    --light: #F7F8FC;
+    --dark: #111111;
+}
+
+.nav-link {
+  color: #727171 !important; /* claro */
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #000000 !important; /* más oscuro */
+}
+
+/*** Carousel Style ***/
+
+.button-container {
+  display: flex;
+  justify-content: left; /* Centra los botones verticalmente */
+  gap: 20px; /* Espaciado entre los botones */
+  margin-top: 20px; /* Espacio entre el título y los botones */
+}
+
+.btn-productos {
+  padding: 18px 35px; /* Aumenta el padding (alto y ancho del botón) */
+  font-size: 1.5em;   /* Aumenta el tamaño de la fuente */
+  border-radius: 100px; /* Mantén el borde redondeado */
+  color: #F7F8FC;
+  background-color: var(--primary);
+  border: none; /* Elimina el borde del botón */
+  padding: 20px; /* Elimina el padding para que el botón se ajuste al texto */
+  padding-left: 50px; /* Agrega padding a la izquierda para aumentar el espacio entre el texto y el borde del botón */
+  padding-right: 50px;
+}
+
+.btn-servicios {
+  padding: 18px 35px; /* Aumenta el padding (alto y ancho del botón) */
+  font-size: 1.5em;   /* Aumenta el tamaño de la fuente */
+  border-radius: 100px; /* Mantén el borde redondeado */
+  color: #F7F8FC;
+  background-color: var(--secondary);
+  border: none; /* Elimina el borde del botón */
+  padding-left: 50px; /* Agrega padding a la izquierda para aumentar el espacio entre el texto y el borde del botón */
+  padding-right: 50px;
+}
+
+.carousel-item .carousel-caption h2 {
+    font-size: 5cqmax; /* Tamaño del título */
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra para mejorar la legibilidad */
+    text-align: left; /* Alineación del texto */
+}
+
+.carousel-caption {
+  position: absolute;
+  top: 30%; /* Mantén el valor de top para centrarlo verticalmente */
+  right: 30%; /* Mueve el título hacia la derecha */
+  transform: translateX(-15%);
+  color: #000000;
+}
+
+/*** Section Header ***/
+.section-header {
+    position: relative;
+    padding-top: 25px;
+}
+
+.section-header::before {
+    position: absolute;
+    content: "";
+    width: 60px;
+    height: 2px;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+}
+
+.section-header::after {
+    position: absolute;
+    content: "";
+    width: 90px;
+    height: 2px;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--secondary);
+}
+
+.section-header.text-start::before,
+.section-header.text-start::after {
+    left: 0;
+    transform: translateX(0);
+}
+
+/*<!-- Mejores Frutas Start -->*/
+.mejores-frutas-div {
+    display: flex;
+    justify-content: center;
+}
+
+.mejores-frutas {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.img-senor {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 200px 0 50px 0;
+    margin-right: 200px;
+    margin-bottom: 200px;
+}
+
+.bloque-info {
+    max-width: 500px;
+}
+
+.h1 {
+  font-size: 75px;
+}
+
+.btn-info {
+  text-align: center;      /* centra el texto */
+  border-radius: 50px;     /* esquinas redondeadas */
+  background-color: #3CB815;
+  font-size: 20px;
+  color: white;
+  padding: 20px;
+  margin-top: 30px;        /* separación respecto al texto */
+  text-decoration: none;   /* quita el subrayado */
+}
+
+/*<!-- Nos Caracteríza Start -->*/
+.section-header {
+  padding: 80px 20px;
+  text-align: center; /* centra todo el texto */
+}
+
+.section-header h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.section-header p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto; /* centra el párrafo */
+}
+
+/* ── Grid de tarjetas ── */
+.prducts-cards {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+/* ── Cada columna ocupa el mismo espacio ── */
+.section-1,
+.products-cards {
+  width: 260px;
+}
+
+/* ── Tarjetas ── */
+.card-1,
+.section-2,
+.cards {
+  background: #fff;
+  border-radius: 12px;
+  padding: 36px 28px 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  width: 100%;
+}
+
+/* ── Imágenes de íconos ── */
+.card-1 img,
+.section-2 img,
+.section-3 {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+/* Fix: en card 2 el img tiene clase card-1 en lugar de estar dentro ── */
+.products-cards > .section-2 {
+  background: #fff;
+  border-radius: 12px;
+  padding: 36px 28px 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.info {
+  font-size: 0.88rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+.mas-info {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 10px 26px;
+  border: 1.5px solid #4caf50;
+  border-radius: 50px;
+  color: #4caf50;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.mas-info:hover {
+  background: #4caf50;
+  color: #fff;
+}
+
+/* ── Nuestros Productos ── */
+.nuestros-productos {
+  padding: 40px 20px;
+  background-color: #fff;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* ── Encabezado: título izq + tabs der ── */
+/* ── Nuestros Productos ── */
+.nuestros-productos {
+  padding: 40px 20px;
+  background-color: #fff;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.productos-encabezado {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.top-bar {
+  display: flex !important;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.barra-roja {
+  display: block !important;
+  width: 30px;
+  height: 3px;
+  background-color: #e05a2b;
+  border-radius: 2px;
+}
+
+.barra-verde {
+  display: block !important;
+  width: 30px;
+  height: 3px;
+  background-color: #4caf50;
+  border-radius: 2px;
+}
+
+.titulo-productos {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.subtitulo-productos {
+  font-size: 0.88rem;
+  color: #666;
+  max-width: 320px;
+  line-height: 1.6;
+}
+
+/* ── Tabs ── */
+.tabs-section {
+  display: flex !important;
+  align-items: center;
+}
+
+.tabs {
+  list-style: none !important;
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 1.5px solid #4caf50;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.tab-item {
+  display: block !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Quitar el bullet point que pone Bootstrap */
+.tab-item::before,
+.tab-item::marker {
+  display: none !important;
+  content: none !important;
+}
+
+.tab-link {
+  display: block !important;
+  padding: 8px 18px !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4caf50 !important;
+  text-decoration: none !important;
+  background: #fff !important;
+  border-right: 1.5px solid #4caf50;
+  transition: background 0.2s, color 0.2s;
+}
+
+.tab-item:last-child .tab-link {
+  border-right: none;
+}
+
+.tab-item.tab-activo .tab-link,
+.tab-link:hover {
+  background: #4caf50 !important;
+  color: #fff !important;
+}
+
+/* ── Grid de productos ── */
+.productos-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 16px;
+}
+
+/* ── Tarjeta de producto ── */
+.producto-card {
+  border: 1px solid #e8e8e8 !important;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex !important;
+  flex-direction: column !important;
+  background: #fff;
+  float: none !important;
+  width: auto !important;
+}
+
+.producto-img-wrap {
+  background-color: #f5f8f0;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  height: 180px;
+}
+
+.producto-img {
+  max-width: 100% !important;
+  max-height: 140px;
+  object-fit: contain;
+  width: auto !important;
+  height: auto !important;
+}
+
+.producto-info {
+  padding: 12px 14px 4px;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px;
+  text-align: center;
+}
+
+.producto-nombre {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1a1a1a !important;
+  text-decoration: none !important;
+}
+
+.producto-nombre:hover {
+  color: #4caf50 !important;
+}
+
+.producto-precio {
+  font-size: 0.9rem;
+  color: #4caf50;
+  font-weight: 600;
+}
+
+.producto-acciones {
+  display: flex !important;
+  justify-content: space-around;
+  padding: 10px 14px 14px;
+  border-top: 1px solid #f0f0f0;
+  margin-top: 8px;
+}
+
+.accion-link {
+  font-size: 0.78rem;
+  color: #4caf50 !important;
+  text-decoration: none !important;
+  display: flex !important;
+  align-items: center;
+  gap: 4px;
+}
+
+.accion-link:hover {
+  color: #2e7d32 !important;
+}
+
+@media (max-width: 640px) {
+  .productos-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .productos-encabezado {
+    flex-direction: column !important;
+  }
+}
+
+/* ── Fincas Section ── */
+.fincas-section {
+  background-color: #4caf50;
+  padding: 40px 50px;
+}
+
+.fincas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.finca {
+  flex: 1;
+}
+
+.finca .titulo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.finca .parrafo {
+  font-size: 0.88rem;
+  color: #fff;
+  line-height: 1.7;
+}
+
+.ingresos {
+  flex-shrink: 0;
+}
+
+.ingresar {
+  display: inline-block;
+  padding: 14px 36px;
+  background-color: #e05a2b;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 25px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.ingresar:hover {
+  background-color: #c94e22;
+  color: #fff;
+}
+
+/* ── Footer ── */
+.footer-section {
+  background-color: #1a1a1a;
+  padding: 50px 40px;
+  color: #ccc;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 960px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* ── Columna 1: Logo ── */
+.footer-logo h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #4caf50;
+  margin-bottom: 16px;
+}
+
+.footer-logo h1 span {
+  color: #e05a2b;
+}
+
+.footer-logo p {
+  font-size: 0.88rem;
+  color: #aaa;
+  line-height: 1.7;
+  max-width: 220px;
+}
+
+/* ── Columna 2: Dirección ── */
+.footer-direccion h4 {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer-direccion p {
+  font-size: 0.88rem;
+  color: #aaa;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-direccion p i {
+  color: #4caf50;
+  font-size: 1rem;
+}
+
+/* ── Columna 3: Accesos Rápidos ── */
+.footer-accesos h4 {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer-accesos a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: #aaa;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.2s;
+}
+
+.footer-accesos a::before {
+  color: #4caf50;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.footer-accesos a:hover {
+  color: #4caf50;
+}
